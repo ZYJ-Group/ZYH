@@ -135,7 +135,7 @@ $$
 
 把详细描述压缩，把 768 维的长描述压缩成更短的 **128 维特征向量**，方便后续处理
 $$
-(z_i = g(f(x_i))
+ (z_i = g(f(x_i)) 
 $$
 
 - *f*(⋅)：前面特征提取，输出 768 维；
@@ -155,7 +155,7 @@ $$
 
 **2.4.1  粗略定位**
 $$
-s_t = \text{Agg} \left( \left\{ \frac{\substack{z_t^{\top} z}{\|z_t\|_2 \|z\|_2}} | z \in \mathcal{B} \right\} \right) 
+  s_t = \text{Agg} \left( \left\{ \frac{\substack{z_t^{\top} z}{\|z_t\|_2 \|z\|_2}} | z \in \mathcal{B} \right\} \right)  
 $$
 Zt：当前第 *t* 帧提取出的 128 维视觉特征；
 
@@ -177,14 +177,14 @@ St−1：前一帧的相似度；
 
 **2.4.3 细定位**
 $$
-\begin{aligned}&t^{*}_{start}=\arg\max_{t\in\mathcal{W}_{s}}\Delta s_{t}\\ &\\&t^{*}_{end}=\arg\max_{t\in\mathcal{W}_{e}}\Delta s_{t}\\ \end{aligned}
+  \begin{aligned}&t^{*}_{start}=\arg\max_{t\in\mathcal{W}_{s}}\Delta s_{t}\\ &\\&t^{*}_{end}=\arg\max_{t\in\mathcal{W}_{e}}\Delta s_{t}\\ \end{aligned}  
 $$
 
 - W*s*：围绕粗异常区间**起点**的局部小窗口；
 - We：围绕粗异常区间**终点**的局部小窗口；
 
 $$
- \mathcal{T}_{\text{anomaly}} = \{ t_{\text{start}}^*, \ldots, t_{\text{end}}^{*} \} 
+  \mathcal{T}_{\text{anomaly}} = \{ t_{\text{start}}^*, \ldots, t_{\text{end}}^{*} \}  
 $$
 
 
